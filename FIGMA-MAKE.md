@@ -1,7 +1,5 @@
 # Build it in Figma Make (no coding setup)
 
-See a working example: https://www.figma.com/make/ofRMfUh9fmm52BPhMwoi4T/Image-generation-app-with-ElevenLabs
-
 Figma Make writes the app for you, but the API key can't live in the browser. It lives in a small server called a Supabase edge function. Most of the steps below are about getting that server set up.
 
 ## Before you start
