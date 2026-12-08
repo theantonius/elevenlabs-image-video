@@ -1,0 +1,16 @@
+{
+  "name": "elevenlabs-image-video",
+  "version": "1.0.0",
+  "description": "Type a prompt, get an image fast with the ElevenLabs Image & Video API. Node starter plus a Figma Make prompt for students.",
+  "main": "server.mjs",
+  "scripts": {
+    "start": "node server.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@elevenlabs/elevenlabs-js": "^2.80.0"
+  },
+  "type": "module"
+}
