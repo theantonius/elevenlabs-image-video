@@ -1,4 +1,13 @@
 // Tiny local server: serves the page and turns a prompt into an image via ElevenLabs.
+//
+// Why a server at all? The API key must never reach the browser, or anyone could copy it
+// and spend your credits. The page talks to this server, and only this server talks to ElevenLabs.
+// (In Figma Make, a Supabase edge function plays this role. See FIGMA-MAKE.md.)
+//
+// Key rules learned the hard way:
+// - The key starts with "sk_" and is shown only once. The "Key ID" on the ElevenLabs keys page is NOT the key.
+// - The key needs the "Image & Video" permission, on a Pro plan or higher.
+//
 // Loads ELEVENLABS_API_KEY from .env into the process environment before the SDK is imported.
 import http from "node:http";
 import { readFile } from "node:fs/promises";

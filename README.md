@@ -2,10 +2,14 @@
 
 Type a prompt, press Generate, get an image. Uses the ElevenLabs Image API with the fast `gemini-3.1-flash-lite-image` model.
 
+**Not technical? Build it in Figma Make instead:** see [FIGMA-MAKE.md](FIGMA-MAKE.md). No install needed.
+
+The rest of this page is for running it on your own computer with Node.js.
+
 ## What you need
 
 - Node.js 20.12 or newer (https://nodejs.org)
-- An ElevenLabs API key with the **Image & Video** permission turned on (https://elevenlabs.io/app/settings/api-keys)
+- An ElevenLabs API key with the **Image & Video** permission turned on (https://elevenlabs.io/app/settings/api-keys). Copy it when you create it: it starts with `sk_` and is shown only once. The "Key ID" on the keys page is not the key.
 - An ElevenLabs plan that includes image generation (Pro or higher)
 
 ## Setup
@@ -33,6 +37,7 @@ Stop the server with Ctrl+C. If you change `.env`, stop and start the server aga
 
 ## Common errors
 
+- `API key ID used as API key`: you pasted the Key ID. Paste the `sk_` key instead, or make a new key.
 - `missing the permission image_video_generation`: edit your API key on ElevenLabs and turn on Image & Video.
 - `paid_plan_required`: the ElevenLabs account plan doesn't include image generation.
 - `ENOENT ... .env`: you skipped `cp .env.example .env`.
