@@ -47,6 +47,16 @@ When Make shows the "Create a secret" box, paste your `sk_` key and click Create
 
 To change it later: Make settings > Integrations > Supabase > Manage secrets.
 
+## Changing your key later
+
+If you get a new key, paste this into the Make chat:
+
+```
+Ask me to update the secret named ELEVENLABS_API_KEY. I will enter the new value in the secret box, not in chat. After it's saved, redeploy the edge function and confirm /health returns ok.
+```
+
+When the secret box appears, paste the new key there and save. Then try Generate again.
+
 ## Step 5: Test it
 
 Type a prompt in the preview and click Generate.
@@ -60,6 +70,6 @@ Type a prompt in the preview and click Generate.
 | "...is not configured" or the secret name is wrong | The code reads a different secret name than the one you created | Tell Make: "Read the secret named ELEVENLABS_API_KEY." Then check Manage secrets |
 | "API key ID used as API key" | You pasted the Key ID, not the key | Paste the `sk_` key in Manage secrets. If you lost it, make a new key |
 | "missing the permission image_video_generation" | The key doesn't have Image & Video turned on | Edit the key on ElevenLabs and turn it on |
-| "paid_plan_required" | The ElevenLabs plan doesn't include images | Upgrade to Pro or higher |
+| "HTTP 402", "requires a Pro plan or above", or "paid_plan_required" | Your ElevenLabs plan can't make images through the API. The ElevenLabs student program gives a Creator account, which isn't enough | You need a key from a Pro account. Once you have one, follow "Changing your key later" |
 
 Only paste your API key into the secret box. Never paste it into a chat or prompt (Figma Make, ChatGPT, Claude, or anyone), and never upload it to GitHub. Anyone who has it can spend your credits.

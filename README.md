@@ -39,7 +39,7 @@ Stop the server with Ctrl+C. If you change `.env`, stop and start the server aga
 
 - `API key ID used as API key`: you pasted the Key ID. Paste the `sk_` key instead, or make a new key.
 - `missing the permission image_video_generation`: edit your API key on ElevenLabs and turn on Image & Video.
-- `paid_plan_required`: the ElevenLabs account plan doesn't include image generation.
+- `paid_plan_required` or HTTP 402 "requires a Pro plan or above": the account plan can't make images through the API. ElevenLabs student accounts are Creator, not Pro, so use a key from a Pro account.
 - `ENOENT ... .env`: you skipped `cp .env.example .env`.
 - `process.loadEnvFile is not a function`: your Node.js is too old. Install the current LTS.
 
